@@ -51,4 +51,4 @@ end
 
 gem "standard", "~> 1.54", groups: [:development, :test]
 
-gem "image_processing", "~> 2.0"
+gem "image_processing", "~> 2.3"
